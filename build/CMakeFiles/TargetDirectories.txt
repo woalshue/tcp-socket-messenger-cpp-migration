@@ -1,0 +1,13 @@
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/CMakeFiles/edit_cache.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/CMakeFiles/rebuild_cache.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/_deps/json-build/CMakeFiles/edit_cache.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/_deps/json-build/CMakeFiles/rebuild_cache.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-common/CMakeFiles/messenger-common.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-common/CMakeFiles/edit_cache.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-common/CMakeFiles/rebuild_cache.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-server/CMakeFiles/messenger-server.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-server/CMakeFiles/edit_cache.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-server/CMakeFiles/rebuild_cache.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-client/CMakeFiles/messenger-client.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-client/CMakeFiles/edit_cache.dir
+/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-client/CMakeFiles/rebuild_cache.dir

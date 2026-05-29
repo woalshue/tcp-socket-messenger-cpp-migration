@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmessenger-common.a "CMakeFiles/messenger-common.dir/src/Protocol.cpp.o"
+/usr/bin/ranlib libmessenger-common.a

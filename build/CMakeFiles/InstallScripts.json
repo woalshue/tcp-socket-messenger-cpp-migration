@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/cmake_install.cmake",
+		"/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/_deps/json-build/cmake_install.cmake",
+		"/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-common/cmake_install.cmake",
+		"/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-server/cmake_install.cmake",
+		"/Users/hetqwi/Desktop/messenger-server-cpp-migration/build/messenger-client/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
